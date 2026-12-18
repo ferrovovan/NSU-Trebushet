@@ -1,0 +1,48 @@
+# артефакты прогонов симуляции и временный вывод
+out/
+sim_dynamics.csv
+sim_trajectory.csv
+sim_plot.png
+sim_plot_*.png
+
+# окружение и кэш
+.venv/
+.uv-cache/
+__pycache__/
+*.pyc
+*.tmp
+
+# автобэкапы FreeCAD (история — в git)
+*.FCBak
+*.bak.FCStd
+
+# страховочные копии курсовой перед правками
+docs/archive/
+*.gsf-save-*
+docs/.gsf-save-*
+
+# скриншоты для сверки вёрстки (рабочие заметки, не результат)
+assets/screens/
+
+# большие видео
+assets/*.mp4
+assets/*.mkv
+recording-*
+
+# мусор редакторов/ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+~$*
+.~lock.*#
+.agent_work/
+.anchors.json
+*.lock
+
+# локальные правки макроса «для себя»
+trebuchet_sim_local.py
+
+# черновики расчётных схем (финальные версии в корне figures/)
+figures/v_/

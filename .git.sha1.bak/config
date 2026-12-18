@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	sshCommand = ssh -F /dev/null -i ~/.ssh/git-ssh_rsa -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new
+[remote "origin"]
+	url = git@github.com:ferrovovan/NSU-Trebushet.git
+	fetch = +refs/heads/*:refs/remotes/origin/*

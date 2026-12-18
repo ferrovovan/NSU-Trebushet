@@ -1,0 +1,9 @@
+[project]
+name = "trebushet"
+version = "1.0.0"
+description = "Курсовой проект по механике: требушет на резиновых жгутах — CAD, расчётная модель, баллистика"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.8",
+]
